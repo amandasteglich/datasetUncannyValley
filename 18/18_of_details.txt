@@ -1,0 +1,13 @@
+Input:E:\Greice\Doutorado\Modelos\UV6.0\temp\18.mp4
+Input full path:E:\Greice\Doutorado\Modelos\UV6.0\temp\18.mp4
+Camera parameters:700,700,512,288
+Output HOG:18.hog
+Output video:18.avi
+Output aligned directory:18_aligned
+Output csv:18.csv
+Gaze: 1
+AUs: 1
+Landmarks 2D: 1
+Landmarks 3D: 1
+Pose: 1
+Shape parameters: 1

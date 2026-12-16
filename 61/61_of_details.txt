@@ -1,0 +1,12 @@
+Input:C:\Users\VHLab\Downloads\dataset_base (1)\dataset_base\61\61.avi
+Input full path:C:\Users\VHLab\Downloads\dataset_base (1)\dataset_base\61\61.avi
+Camera parameters:1312.5,1312.5,960,540
+Output HOG:61.hog
+Output aligned directory:61_aligned
+Output csv:61.csv
+Gaze: 0
+AUs: 0
+Landmarks 2D: 0
+Landmarks 3D: 0
+Pose: 0
+Shape parameters: 0
